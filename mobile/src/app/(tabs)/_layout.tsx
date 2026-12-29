@@ -14,6 +14,7 @@ export default function TabsLayout() {
       <Tabs.Screen name="home" options={{ title: 'Home', tabBarIcon: icon('home-outline') }} />
       <Tabs.Screen name="courses" options={{ title: 'Courses', tabBarIcon: icon('book-outline') }} />
       <Tabs.Screen name="upload" options={{ title: 'Upload', tabBarIcon: icon('add-circle') }} />
+      <Tabs.Screen name="chatbot" options={{ title: 'ChatBot', tabBarIcon: icon('chatbubble-ellipses-outline')}}/>
       <Tabs.Screen name="profile" options={{ title: 'Profile', tabBarIcon: icon('person-outline') }} />
     </Tabs>
   );
